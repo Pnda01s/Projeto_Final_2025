@@ -9,6 +9,6 @@ export async function prepararRelatorioFinanceiro() {
         "Quantidade de Pedidos": dado.qtd,
         "Faturamento Total": `R$ ${dado.fat.toFixed(2)}`,
         "Lucro Líquido": `R$ ${dado.luc.toFixed(2)}`
-    })); // Formata os dados para ficar bonito na tela
+    })); 
     
 }
