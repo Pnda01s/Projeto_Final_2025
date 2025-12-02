@@ -30,7 +30,7 @@ export async function realizarVendaCompleta(
 
     let precoTotalDoPedido = 0;
     let lucroTotalDoPedido = 0;
-    const itensValidados = [];
+    const itensValidados: any[] = [];
 
 
     for (const item of listaDeItens) {
